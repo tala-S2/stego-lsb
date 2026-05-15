@@ -1,0 +1,100 @@
+# ---------------------------------------------------------------
+# Byte-compiled / optimized / DLL files
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ---------------------------------------------------------------
+# Distribution / packaging
+# ---------------------------------------------------------------
+build/
+dist/
+*.egg-info/
+*.egg
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+MANIFEST
+pip-wheel-metadata/
+
+# ---------------------------------------------------------------
+# Virtual environments
+# ---------------------------------------------------------------
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ---------------------------------------------------------------
+# Testing & coverage
+# ---------------------------------------------------------------
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+htmlcov/
+
+# ---------------------------------------------------------------
+# Type checkers
+# ---------------------------------------------------------------
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# ---------------------------------------------------------------
+# IDE / Editor files
+# ---------------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.spyproject/
+.spyderproject
+
+# ---------------------------------------------------------------
+# OS generated files
+# ---------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------
+# Project-specific artefacts
+# ---------------------------------------------------------------
+# Generated stego images and decoded outputs from local experiments.
+# Keep example assets explicitly committed; ignore everything else.
+out/
+*.stego.png
+*.decoded.txt
+logs/
+*.log

@@ -1,0 +1,6 @@
+# Runtime dependencies
+numpy==1.26.4
+Pillow==10.3.0
+
+# Development / testing dependencies
+pytest==8.2.2
